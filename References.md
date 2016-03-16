@@ -2,3 +2,4 @@
 * OWASP: [Using the Java Cryptographic Extensions](https://www.owasp.org/index.php/Using_the_Java_Cryptographic_Extensions)
 * SO: [How to store private encrypted user data in the database, but make them available to other chosen users?](http://stackoverflow.com/questions/7529582/how-to-store-private-encrypted-user-data-in-the-database-but-make-them-availabl)
 * SO: [How to create a secure random AES key in Java?](http://stackoverflow.com/questions/18228579/how-to-create-a-secure-random-aes-key-in-java)
+* GAE: [Server-Side Encryption of Google Datastore](https://cloud.google.com/datastore/docs/concepts/encryption-at-rest)
