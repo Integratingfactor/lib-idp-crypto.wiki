@@ -1,2 +1,3 @@
 * [Java Cryptography Architecture](http://docs.oracle.com/javase/7/docs/technotes/guides/security/crypto/CryptoSpec.html)
 * [How to store private encrypted user data in the database, but make them available to other chosen users?](http://stackoverflow.com/questions/7529582/how-to-store-private-encrypted-user-data-in-the-database-but-make-them-availabl)
+* [How to create a secure random AES key in Java?](http://stackoverflow.com/questions/18228579/how-to-create-a-secure-random-aes-key-in-java)
