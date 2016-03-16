@@ -3,3 +3,4 @@
 * SO: [How to store private encrypted user data in the database, but make them available to other chosen users?](http://stackoverflow.com/questions/7529582/how-to-store-private-encrypted-user-data-in-the-database-but-make-them-availabl)
 * SO: [How to create a secure random AES key in Java?](http://stackoverflow.com/questions/18228579/how-to-create-a-secure-random-aes-key-in-java)
 * GAE: [Server-Side Encryption of Google Datastore](https://cloud.google.com/datastore/docs/concepts/encryption-at-rest)
+* CERT: [SEI CERT Oracle Coding Standard for Java](https://www.securecoding.cert.org/confluence/display/java/SEI+CERT+Oracle+Coding+Standard+for+Java)
