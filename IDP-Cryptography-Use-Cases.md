@@ -20,5 +20,6 @@
 
 ### server side encryption/decryption using user's pass phrase
 * library will provide engine class to generate/issue passphrase based encryption (PBE) key
+* IDP service will provide API to register PBE for user account/project ID based on client scope
 * IDP service will use PBE key for server side encryption of user's sensitive data
 * IDP service will provide API to get PBE key for user account/project ID based on client scope
