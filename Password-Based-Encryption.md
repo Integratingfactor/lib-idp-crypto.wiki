@@ -14,6 +14,8 @@ When a user is on-boarded in an org, we'll create a new PBE defintion for the us
 * key size
 * (optional) cipher initialization vector
 
+> Reason we need this PBE definition is so that PBE keys can be regenerated as needed with user's passphrase, without having to store the passphrase in the key vault.
+
 Above information will be specific to a user/org, and MUST be used for securely storing any sensitive and private user data by the applications registered for the project.
 
 #### PBE Usage
