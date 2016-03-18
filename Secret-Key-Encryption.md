@@ -15,7 +15,7 @@ When a project is registered with IDP service, we'll create a new Secret Key def
 
 #### Secret Key usage
 * Library will provide class declarations to define secret key definition/specs
-* Library will provide factory classes to generate and initialize with keys and ciphers using the key definition class objects
+* Library will provide factory classes to generate and initialize with keys and ciphers using the secret key definition class objects
 * Library will provide factory methods to encrypt plaintext into ciphertext with embedded IV and Key version information in ciphertext
 * Library will provide factory method to decrypt ciphertext into plaintext and key version
 * Applications will use library factory classes to initialize with key definitions fetched from IDP.
