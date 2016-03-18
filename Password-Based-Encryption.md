@@ -19,9 +19,13 @@ When a user is on-boarded in an org, we'll create a new PBE defintion for the us
 Above information will be specific to a user/org, and MUST be used for securely storing any sensitive and private user data by the applications registered for the project.
 
 #### PBE Usage
-IDP service will act as key vault on Integratingfactor.com platform. API's will be published for applications to request PBE keys from IDP for runtime usage.
-
-Applications are responsible for proper usage and disposal of PBE keys. Any compromise on application side due to negligence in PBE key handling should limit the attack vector to applications associated with their project. Any other projects will not get impacted with PBE compromise on a specific project.
+* Library will provide class declarations to define PBE key definition/specs
+* Library will provide factory classes to generate and initialize with keys and ciphers using the key definition class object AND user's passphrase
+* Library will provide factory methods to encrypt plaintext into ciphertext with embedded IV and Key version information in ciphertext
+* Library will provide factory method to decrypt ciphertext into plaintext and key version
+* IDP will use PBE keys to encrypt/decrypt user's private secret keys
+* When application requests user's private secret key, IDP will decrypt on the fly using PBE
+* **Application does not gets actual PBE, only gets user's private key secured with PBE**
 
 ### Sample PBE flow
 Following illustration shows a sample flow on how PBE keys are used (and disposed):
