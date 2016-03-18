@@ -7,8 +7,18 @@ Another example would be to distribute as shared encryption key among users for 
 
 #### Secret Key Initialization
 When a project is registered with IDP service, we'll create a new Secret Key definition for project consisting of following information:
-* Encryption algorithm
+* Cipher algorithm/mode/scheme
+* Key generator algorithm
+* key size
+* byte[] of encoded key
+* version of the definition
 
-
+#### Secret Key usage
+* Library will provide class declarations to define secret key definition/specs
+* Library will provide factory classes to generate and initialize with keys and ciphers using the key definition class objects
+* Library will provide factory methods to encrypt plaintext into ciphertext with embedded IV and Key version information in ciphertext
+* Library will provide factory method to decrypt ciphertext into plaintext and key version
+* Applications will use library factory classes to initialize with key definitions fetched from IDP.
 
 ### Sample Secrect Key Encryption flow
+TBD
