@@ -29,4 +29,4 @@ Above information will be specific to a user/org, and MUST be used for securely 
 
 ### Sample PBE flow
 Following illustration shows a sample flow on how PBE keys are used (and disposed):
-![PBE usage](https://raw.githubusercontent.com/Integratingfactor/faq/master/crypto/images/PBE-IDP-Usage.jpeg)
+![PBE usage](https://github.com/Integratingfactor/faq/blob/master/crypto/images/KMS-User-Key-Generation.jpg)
